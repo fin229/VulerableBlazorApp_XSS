@@ -1,0 +1,1 @@
+# VulerableBlazorApp_XSS
